@@ -6,7 +6,7 @@
 - Existing site is a static, single-page HTML/CSS/JavaScript project with no application dependencies or build pipeline. GitHub Pages serves it from `/portfolio/`.
 - Keep the static architecture for Phase 1. It already suits GitHub Pages and avoids a migration before the content and interactions are verified. Reassess React/Vite only if later phases become difficult to maintain in vanilla JS.
 - Put reusable, public portfolio content in `data/portfolio.js` as later phases are implemented. Keep private reference PDFs, certificates, and drafts under the ignored `refereces/` folder.
-- Visual direction: editorial typography, near-black and charcoal surfaces, burgundy and muted rose accents, restrained motion, accessible contrast. The reference collage is inspiration, not a template to copy.
+- Visual direction: editorial typography, warm white and pale blue surfaces, blue and purple accents, restrained motion, accessible contrast. The reference collage is inspiration, not a template to copy.
 - Source of truth: Nadee's supplied CV and local research/publication documents, then public repositories. Never infer personal contributions from a group repository alone.
 
 ## Progress
