@@ -1,99 +1,35 @@
-# Modern Portfolio Website
+# Nadee Hewapathirana — Portfolio
 
-A clean, responsive portfolio website built with modern HTML, CSS, and JavaScript. Optimized for GitHub Pages deployment.
+An editorial, responsive portfolio for Nadee Hewapathirana. Phase 1 of the redesign is implemented; the remaining research, publication, and project case-study work is tracked in [PORTFOLIO_PLAN.md](PORTFOLIO_PLAN.md).
 
-## Features
+## Run locally
 
-- **Modern Design**: Clean, minimalist design following current UI/UX trends
-- **Responsive Layout**: Fully responsive design that works on all devices
-- **Dark/Light Theme**: Toggle between dark and light themes
-- **Smooth Animations**: Subtle animations and transitions for better UX
-- **Accessibility**: Built with accessibility best practices
-- **Performance Optimized**: Fast loading and smooth scrolling
-- **GitHub Pages Ready**: Deployed and hosted on GitHub Pages
+Requires Node.js. No production packages are needed.
 
-## Technologies Used
-
-- HTML5
-- CSS3 (CSS Grid, Flexbox, CSS Variables)
-- Vanilla JavaScript (ES6+)
-- Font Awesome Icons
-- Google Fonts (Inter)
-
-## Sections
-
-1. **Hero Section**: Introduction with animated typing effect and professional photo
-2. **About Section**: Personal background, skills, and education with interactive toggles
-3. **Projects Section**: Featured projects with hover effects and technology tags
-4. **Contact Section**: Contact information and contact form
-
-## Local Development
-
-1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/portfolio.git
+npm run dev
 ```
 
-2. Open `index.html` in your browser or use a local server:
-```bash
-# Using Python
-python -m http.server 8000
+Open http://127.0.0.1:8000/portfolio/ to test the same repository base path used by GitHub Pages.
 
-# Using Node.js
-npx serve .
+```bash
+npm run check
 ```
 
-## Deployment
+## Structure
 
-This portfolio is designed to work seamlessly with GitHub Pages:
+- `index.html`: semantic page and metadata
+- `style.css`: design system, layout, animations, responsive styles
+- `main.js`: navigation, project rendering/filtering, scroll effects
+- `data/portfolio.js`: reusable public project and skills content
+- `images/`: public image and CV assets
+- `scripts/dev-server.cjs`: local static server
+- `refereces/`: private, ignored source documents and design references
 
-1. Push your code to a GitHub repository
-2. Go to repository Settings > Pages
-3. Select source branch (usually `main` or `master`)
-4. Your portfolio will be available at `https://your-username.github.io/repository-name`
+GitHub Pages can serve the site directly from the repository root at `/portfolio/`; all site assets use relative paths. No build step is required.
 
-## Customization
+## Content and privacy
 
-### Updating Content
+The public CV at `images/My_Resume.pdf` omits academic referees. Private source documents in `refereces/` and temporary verification tooling in `.pdf-tools/` are excluded by `.gitignore`. Project cards currently label their artwork as conceptual until safe application screenshots are verified. Public repository links are included only where checked. The contact action uses email, with no fake form submission.
 
-- **Personal Information**: Edit the content in `index.html`
-- **Projects**: Update the projects section with your own work
-- **Images**: Replace images in the `images/` folder
-- **Resume**: Replace `my-cv.pdf` with your own resume
-
-### Styling
-
-- **Colors**: Modify CSS variables in `:root` section of `style.css`
-- **Fonts**: Change font imports and variables
-- **Animations**: Adjust transition speeds and effects
-
-### Contact Form
-
-The contact form is set up to work with form handling services like:
-- [Formspree](https://formspree.io/)
-- [Netlify Forms](https://www.netlify.com/products/forms/)
-- [EmailJS](https://www.emailjs.com/)
-
-Update the form action URL in `main.js` to enable form submissions.
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## Performance
-
-- Optimized images
-- Minimal external dependencies
-- Efficient CSS and JavaScript
-- Accessibility compliant
-
-## Contact
-
-Feel free to reach out if you have any questions or suggestions:
-
-- Email: nadeehewapathirana987@gmail.com
-- LinkedIn: [Nadee Hewapathirana](https://www.linkedin.com/in/nadee-hewapathirana-006562322/)
-- GitHub: [@IT22371836](https://github.com/IT22371836)
+Do not push or deploy without Nadee's approval.

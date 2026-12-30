@@ -1,502 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadee Hewapathirana - Full Stack Developer</title>
-    <meta name="description" content="Full Stack Developer specializing in React, JavaScript, and modern web technologies. Creating beautiful and functional web applications.">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/429baa35fb.js" crossorigin="anonymous"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8faff">
+  <meta name="description" content="Nadee Hewapathirana is a full stack developer and undergraduate researcher creating modern software and intelligent systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nadee Hewapathirana — Developer & Researcher">
+  <meta property="og:description" content="Full stack development, thoughtful digital experiences, and AI/ML research.">
+  <meta property="og:image" content="https://it22371836.github.io/portfolio/images/user.jpg">
+  <meta property="og:url" content="https://it22371836.github.io/portfolio/">
+  <title>Nadee Hewapathirana — Developer & Researcher</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
 </head>
 <body>
-    <!-- Skip Link for Accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            
-            
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#hero" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            
-            <div class="nav-actions">
-                <a href="images/My_Resume.pdf" download class="btn btn-outline">Resume</a>
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-                    <i class="fas fa-sun"></i>
-                </button>
-            </div>
-            
-            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a class="brand" href="#home" aria-label="Nadee Hewapathirana, home"><span class="brand-symbol">nh<span>.</span></span><span class="brand-caption">NADEE<br>HEWAPATHIRANA</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="header-resume" href="images/My_Resume.pdf" download>Download CV <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero">
-        <div class="hero-background">
-            <div class="hero-grid"></div>
-        </div>
-        
-        <div class="container">
-            <div class="hero-content" id="main-content">
-                <div class="hero-text">
-                    <div class="hero-badge">
-                        <span class="badge-dot"></span>
-                        Available for opportunities
-                    </div>
-                    
-                    <h1 class="hero-title">
-                        Hi, I'm <span class="gradient-text">Nadee</span><br>
-                        <span class="typing-text">Full Stack Developer</span>
-                    </h1>
-                    
-                    <p class="hero-description">
-                        I create beautiful, responsive web applications using modern technologies. 
-                        Passionate about clean code, user experience, and innovative solutions.
-                    </p>
-                    
-                    <div class="hero-actions">
-                        <a href="#contact" class="btn btn-primary">
-                            <span>Let's Talk</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="#projects" class="btn btn-ghost">
-                            <span>View Work</span>
-                            <i class="fas fa-eye"></i>
-                        </a>
-                    </div>
-                    
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <div class="stat-number">5+</div>
-                            <div class="stat-label">Projects</div>
-                        </div>
-                        <div class="stat">
-                            <div class="stat-number">3</div>
-                            <div class="stat-label">Years Learning</div>
-                        </div>
-                        <div class="stat">
-                            <div class="stat-number">6+</div>
-                            <div class="stat-label">Technologies</div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="hero-visual">
-                    <div class="profile-card">
-                        <div class="profile-image">
-                            <img src="images/user.jpg" alt="Nadee Hewapathirana">
-                        </div>
-                    </div>
-                </div>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div><div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <div class="hero-kicker reveal"><span class="status-dot"></span> DEVELOPER / RESEARCHER <span class="kicker-line"></span> MATARA, SRI LANKA</div>
+          <p class="hero-pretitle reveal">HELLO, I'M</p>
+          <h1 id="hero-title" class="hero-title"><span class="title-line"><span>Nadee</span></span><span class="title-line"><span>Hewapathirana<span class="title-period">.</span></span></span></h1>
+          <div class="hero-bottom-row">
+            <div class="hero-description reveal">
+              <p class="hero-role">Full Stack Developer <span class="role-divider">/</span> Undergraduate Researcher</p>
+              <p>Information Technology undergraduate passionate about building modern software solutions, full stack applications, and intelligent systems powered by AI and machine learning.</p>
+              <div class="hero-actions"><a class="button button-primary magnetic" href="#projects">View my work <span aria-hidden="true">↗</span></a><a class="button button-secondary magnetic" href="images/My_Resume.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
+              <div class="hero-socials" aria-label="Social profiles">
+                <a href="https://github.com/IT22371836" target="_blank" rel="noopener noreferrer" aria-label="Nadee on GitHub"><span class="social-symbol" aria-hidden="true">GH</span><span>GitHub</span><span aria-hidden="true">↗</span></a>
+                <a href="https://www.linkedin.com/in/nadee-hewapathirana-006562322/" target="_blank" rel="noopener noreferrer" aria-label="Nadee on LinkedIn"><span class="social-symbol" aria-hidden="true">in</span><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+              </div>
             </div>
-            
-            <div class="scroll-indicator">
-                <div class="scroll-text">Scroll to explore</div>
-                <div class="scroll-arrow">
-                    <i class="fas fa-chevron-down"></i>
-                </div>
+            <div class="hero-portrait reveal" data-depth>
+              <div class="portrait-backdrop"></div><div class="portrait-frame"></div>
+              <img src="images/user.jpg" alt="Nadee Hewapathirana" width="894" height="1280" fetchpriority="high">
+              <span class="portrait-label">01 / THE PERSON BEHIND THE WORK</span>
+              <span class="portrait-star" aria-hidden="true">✳</span>
             </div>
+          </div>
         </div>
+        <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><span class="scroll-cue-line"></span><span aria-hidden="true">↓</span></a>
+        <span class="hero-index">PORTFOLIO — 2027</span>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-tag">Get to know me</div>
-                <h2 class="section-title">About Me</h2>
-                <p class="section-description">
-                    Passionate developer dedicated to creating exceptional digital experiences
-                </p>
-            </div>
-            
-            <div class="about-content">
-                <div class="about-text">
-                    <div class="about-card">
-                        <div class="card-content">
-                            <h3>My Journey</h3>
-                            <p>
-                                I'm a 3rd year Information Technology undergraduate at Sri Lanka Institute of Information Technology. 
-                                My journey in tech started with curiosity and has evolved into a passion for creating meaningful digital solutions.
-                            </p>
-                            <p>
-                                Seeking opportunities in frontend development to enhance user interfaces and grow professionally. 
-                                I specialize in the MERN stack, React Native for mobile development, and have experience with Java and Spring Boot.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <div class="about-card">
-                        <div class="card-content">
-                            <h3>What I Do</h3>
-                            <p>
-                                I create web and mobile applications that are both beautiful and functional. 
-                                My focus is on writing clean, efficient code and delivering exceptional user experiences.
-                            </p>
-                            <p>
-                                Always learning and exploring new technologies to stay at the forefront of digital innovation.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skills-section">
-                    <div class="skills-header">
-                        <h3>Skills & Technologies</h3>
-                        <div class="view-toggle">
-                            <button class="toggle-btn active" data-view="skills">Skills</button>
-                            <button class="toggle-btn" data-view="education">Education</button>
-                        </div>
-                    </div>
-                    
-                    <div class="skills-content" id="skills-view">
-                        <div class="skills-grid">
-                            <div class="skill-category">
-                                <h4>Frontend</h4>
-                                <div class="skill-tags">
-                                    <span class="skill-tag">HTML5</span>
-                                    <span class="skill-tag">CSS3</span>
-                                    <span class="skill-tag">JavaScript</span>
-                                    <span class="skill-tag">React</span>
-                                    <span class="skill-tag">React Native</span>
-                                </div>
-                            </div>
-                            
-                            <div class="skill-category">
-                                <h4>Backend</h4>
-                                <div class="skill-tags">
-                                    <span class="skill-tag">Node.js</span>
-                                    <span class="skill-tag">Java</span>
-                                    <span class="skill-tag">Spring Boot</span>
-                                    <span class="skill-tag">PHP</span>
-                                </div>
-                            </div>
-                            
-                            <div class="skill-category">
-                                <h4>Database & Tools</h4>
-                                <div class="skill-tags">
-                                    <span class="skill-tag">MongoDB</span>
-                                    <span class="skill-tag">MySQL</span>
-                                    <span class="skill-tag">Git</span>
-                                    <span class="skill-tag">Power BI</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="education-content" id="education-view" style="display: none;">
-                        <div class="education-timeline">
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <h4>Bachelor of Science (Hons) in Information Technology</h4>
-                                    <p class="institution">Sri Lanka Institute of Information Technology</p>
-                                    <p class="duration">2023 - Present</p>
-                                </div>
-                            </div>
-                            
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <h4>Advanced Level - Physical Science Stream</h4>
-                                    <p class="institution">Completed</p>
-                                    <p class="duration">2020</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container section-shell"><div class="section-rail reveal"><span>01 / INTRODUCTION</span><span class="rail-mark">✳</span></div><div class="section-main"><p class="section-kicker reveal">A LITTLE ABOUT ME</p><h2 class="section-title reveal" id="about-title">Building the useful.<br><em>Exploring the possible.</em></h2><div class="about-grid"><p class="large-copy reveal">I develop software with an eye for the experience behind every interaction.</p><div class="body-copy reveal"><p>I'm an Information Technology undergraduate at SLIIT with experience across full stack development and undergraduate research in machine learning and natural language processing.</p><p>My interests bring together practical software engineering, intelligent systems, and academic collaboration.</p></div></div></div></div>
     </section>
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-tag">Portfolio</div>
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-description">
-                    A collection of projects that showcase my skills and passion for development
-                </p>
-            </div>
-            
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="images/project-2.jpg" alt="Food Delivery Management System">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/IT22371836/Food-Delivery-Management-System-full-project" 
-                                   target="_blank" class="project-link" aria-label="View source code">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3 class="project-title">Food Delivery Management System</h3>
-                            <span class="project-type">Featured</span>
-                        </div>
-                        
-                        <p class="project-description">
-                            A comprehensive full-stack web application built using the MERN stack. Features include 
-                            order management, restaurant data handling, delivery tracking, and analytics dashboard with Power BI integration.
-                        </p>
-                        
-                        <div class="project-tech">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">MongoDB</span>
-                            <span class="tech-tag">Power BI</span>
-                        </div>
-                    </div>
-                </article>
-                
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="images/project-4.jpg" alt="Photography Social Media Platform">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/IT22371836/Photography-Social-Media-Platform" 
-                                   target="_blank" class="project-link" aria-label="View source code">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="project-content">
-                        <h3 class="project-title">Photography Social Platform</h3>
-                        <p class="project-description">
-                            A photography-focused social media platform with photo sharing, interactive features, and community engagement.
-                        </p>
-                        
-                        <div class="project-tech">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">REST API</span>
-                            <span class="tech-tag">MySQL</span>
-                        </div>
-                    </div>
-                </article>
-                
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="images/project-1.jpg" alt="Online Taxi Reservation System">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/IT22371836/Online-Taxi-Reservation-System" 
-                                   target="_blank" class="project-link" aria-label="View source code">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="project-content">
-                        <h3 class="project-title">Taxi Reservation System</h3>
-                        <p class="project-description">
-                            Real-time taxi booking system with availability checking, reservation management, and user-friendly interface.
-                        </p>
-                        
-                        <div class="project-tech">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">PHP</span>
-                        </div>
-                    </div>
-                </article>
-                
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="images/project-3.jpg" alt="Online Shopping Store">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/IT22371836/Online-E-Shopping-Store" 
-                                   target="_blank" class="project-link" aria-label="View source code">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="project-content">
-                        <h3 class="project-title">E-Commerce Platform</h3>
-                        <p class="project-description">
-                            Full-featured online clothing store with product browsing, cart management, and secure checkout process.
-                        </p>
-                        
-                        <div class="project-tech">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">Swing</span>
-                            <span class="tech-tag">MySQL</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-            
-            <div class="projects-footer">
-                <a href="https://github.com/IT22371836" target="_blank" class="btn btn-outline">
-                    <i class="fab fa-github"></i>
-                    <span>View All Projects</span>
-                </a>
-            </div>
-        </div>
-    </section>
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-tag">Get in touch</div>
-                <h2 class="section-title">Let's Work Together</h2>
-                <p class="section-description">
-                    Have a project in mind? Let's discuss how we can bring your ideas to life
-                </p>
-            </div>
-            
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4>Email</h4>
-                                <a href="mailto:nadeehewapathirana987@gmail.com">nadeehewapathirana987@gmail.com</a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4>Phone</h4>
-                                <a href="tel:+94718890541">+94 71 889 0541</a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4>Location</h4>
-                                <span>Malabe, Sri Lanka</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <h4>Connect with me</h4>
-                        <div class="social-grid">
-                            <a href="https://www.linkedin.com/in/nadee-hewapathirana-006562322/" target="_blank" class="social-link linkedin">
-                                <i class="fab fa-linkedin-in"></i>
-                                <span>LinkedIn</span>
-                            </a>
-                            <a href="https://github.com/IT22371836" target="_blank" class="social-link github">
-                                <i class="fab fa-github"></i>
-                                <span>GitHub</span>
-                            </a>
-                            <a href="https://www.instagram.com/nadee_th?igsh=MWR1cm9reTgyMnRkcQ==" target="_blank" class="social-link instagram">
-                                <i class="fab fa-instagram"></i>
-                                <span>Instagram</span>
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-cta">
-                        <a href="images/My_Resume.pdf" download class="btn btn-outline">
-                            <i class="fas fa-download"></i>
-                            <span>Download Resume</span>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="contact-form-wrapper">
-                    <form name="submit-to-google-sheet" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="Name" placeholder="John Doe" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="E-mail" placeholder="john@example.com" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="Subject" placeholder="Project Collaboration">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="Message" rows="5" placeholder="Tell me about your project..." required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary">
-                            <span>Send Message</span>
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                    
-                    <div id="form-status" class="form-status"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-text">
-                    <p>&copy; 2025 Nadee Hewapathirana. All rights reserved.</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#hero">Back to top</a>
-                </div>
-            </div>
-        </div>
-    </footer>
 
-    <script src="main.js"></script>
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="container section-shell"><div class="section-rail reveal"><span>02 / EXPERIENCE</span><span class="rail-mark">↗</span></div><div class="section-main"><p class="section-kicker reveal">PROFESSIONAL EXPERIENCE</p><h2 class="section-title reveal" id="experience-title">Where ideas<br><em>became products.</em></h2><div class="experience-panel reveal"><div><span class="eyebrow">DEC 2025 — JUN 2026</span><h3>Software Engineer Intern</h3><p>Vihi IT Solutions</p></div><div><p>Internship projects included Brilliance, a salon management system, and a Human Resource Management System. Detailed responsibilities and contributions are being verified against project documentation.</p><div class="inline-tags"><span>BRILLIANCE</span><span>HRM</span></div></div></div></div></div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container"><div class="section-top reveal"><span class="section-kicker">03 / SELECTED WORK</span><a href="https://github.com/IT22371836" target="_blank" rel="noopener noreferrer">GITHUB PROFILE ↗</a></div><h2 class="section-title reveal" id="projects-title">Things I've <em>built.</em></h2><p class="section-summary reveal">A selection of internship, application, and research work. The images are conceptual visuals; detailed case studies will follow verification of the source repositories.</p><div class="filter-list" aria-label="Project filters"><button class="filter active" data-filter="all" aria-pressed="true">All Projects</button><button class="filter" data-filter="internship" aria-pressed="false">Internship</button><button class="filter" data-filter="full-stack" aria-pressed="false">Full Stack</button><button class="filter" data-filter="web" aria-pressed="false">Web Applications</button><button class="filter" data-filter="research" aria-pressed="false">AI & Research</button></div><div class="project-grid" id="project-grid"></div></div>
+    </section>
+
+    <section class="section research-section" id="research" aria-labelledby="research-title"><div class="container"><div class="section-top reveal"><span class="section-kicker">04 / RESEARCH</span><span>SLIIT · 2026</span></div><div class="research-layout"><div class="research-copy"><h2 class="section-title reveal" id="research-title">A more intelligent<br><em>way to match.</em></h2><p class="large-copy reveal">Weda.lk — AI/ML Driven Maintenance Service Provider Matching Platform for Sri Lanka.</p><p class="body-copy reveal">My individual research component explores a hybrid recommendation engine for intelligent service provider matching. The overall Weda.lk platform is group research; this recommendation component is my individual focus.</p><a class="underlined-link" href="#publications">Explore research & publications ↗</a></div><div class="research-visual reveal" aria-label="Conceptual illustration of service requests connecting to recommendation signals and providers"><span class="visual-caption">CONCEPTUAL RECOMMENDATION FLOW</span><div class="visual-node node-request">SERVICE<br>REQUEST</div><div class="visual-lines"><span></span><span></span><span></span></div><div class="visual-stack"><span>TEXT MATCH</span><span>SEMANTIC MATCH</span><span>CREDIBILITY SIGNAL</span></div><div class="visual-lines"><span></span><span></span><span></span></div><div class="visual-node node-result">MATCHED<br>PROVIDERS</div></div></div><div class="publication-preview reveal"><span>PUBLICATIONS & CONFERENCES</span><p>Explore four conference entries and their exact publication statuses below.</p></div></div></section>
+
+    <section class="section publications-section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="section-top reveal"><span class="section-kicker">05 / PUBLICATIONS</span><span>ICCMM & ICAC · 2026</span></div>
+        <h2 class="section-title reveal" id="publications-title">Research in <em>print & presentation.</em></h2>
+        <p class="section-summary reveal">Conference abstracts and papers connected to the Weda.lk research. Each entry keeps its confirmed status and authorship role.</p>
+        <div class="publication-grid" id="publication-grid"></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title"><div class="container section-shell"><div class="section-rail reveal"><span>06 / TOOLKIT</span><span class="rail-mark">⌘</span></div><div class="section-main"><p class="section-kicker reveal">SKILLS & TECHNOLOGIES</p><h2 class="section-title reveal" id="skills-title">The tools behind<br><em>the thinking.</em></h2><div class="skills-grid" id="skills-grid"></div></div></div></section>
+
+    <section class="section education-section" id="education" aria-labelledby="education-title"><div class="container section-shell"><div class="section-rail reveal"><span>07 / EDUCATION</span><span class="rail-mark">◦</span></div><div class="section-main"><p class="section-kicker reveal">THE FOUNDATION</p><h2 class="section-title reveal" id="education-title">Learning never<br><em>stands still.</em></h2><div class="education-list"><article class="education-entry reveal"><span>FEB 2023 — PRESENT</span><div><h3>BSc (Hons) in Information Technology</h3><p>Information Technology specialization · Sri Lanka Institute of Information Technology (SLIIT)</p></div></article><article class="education-entry reveal"><span>COMPLETED 2020</span><div><h3>G.C.E. Advanced Level — Physical Science</h3><p>St. Thomas Girls' High School, Matara</p></div></article></div><div class="memberships reveal" aria-label="Professional memberships"><p class="memberships-label">PROFESSIONAL MEMBERSHIPS</p><div class="membership-grid"><article class="membership-card"><span class="membership-symbol" aria-hidden="true">✦</span><div><span class="membership-type">PROFESSIONAL COMMUNITY</span><h3>IEEE</h3><p>Member</p></div></article><article class="membership-card"><span class="membership-symbol" aria-hidden="true">✳</span><div><span class="membership-type">STUDENT COMMUNITY</span><h3>Leo Club of SLIIT</h3><p>Member</p></div></article></div></div></div></div></section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container"><p class="section-kicker reveal">08 / LET'S CONNECT</p><h2 class="contact-title reveal" id="contact-title">Have something<br><em>in mind?</em></h2><p class="contact-copy reveal">For opportunities, collaborations, or a good conversation about what we could build together.</p><a class="contact-mail reveal" href="mailto:nadeehewapathirana987@gmail.com">Let's start a conversation <span aria-hidden="true">↗</span></a><div class="contact-socials reveal" aria-label="Social profiles"><a href="https://github.com/IT22371836" target="_blank" rel="noopener noreferrer"><span class="contact-social-mark" aria-hidden="true">GH</span><span><small>EXPLORE MY CODE</small><strong>GitHub</strong></span><span class="contact-social-arrow" aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/nadee-hewapathirana-006562322/" target="_blank" rel="noopener noreferrer"><span class="contact-social-mark" aria-hidden="true">in</span><span><small>CONNECT WITH ME</small><strong>LinkedIn</strong></span><span class="contact-social-arrow" aria-hidden="true">↗</span></a></div><div class="contact-bottom reveal"><span>MATARA, SRI LANKA</span><span>OPEN TO OPPORTUNITIES & COLLABORATION</span></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><span>© <span id="year">2026</span> NADEE HEWAPATHIRANA</span><span>DESIGNED WITH INTENTION · BUILT FOR THE WEB</span><a href="#home">BACK TO TOP ↑</a></div></footer>
 </body>
 </html>

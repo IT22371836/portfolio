@@ -1,0 +1,9 @@
+# Private source material. Never publish these folders.
+/refereces/
+/references/
+/design-references/
+/.pdf-tools/
+/node_modules/
+/dist/
+/.vite/
+*.log
