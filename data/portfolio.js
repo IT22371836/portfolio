@@ -10,7 +10,7 @@ export const projects = [
     monogram: 'B',
     image: 'images/project-visuals/brilliance.jpg',
     imageAlt: 'Conceptual visual of an elegant salon workspace',
-    url: null
+    url: 'https://github.com/VihiThejan/Salon-Management-System-react-node'
   },
   {
     name: 'VIHI HRM',
@@ -34,7 +34,7 @@ export const projects = [
     monogram: 'O',
     image: 'images/project-visuals/orderrush.jpg',
     imageAlt: 'Conceptual food delivery packaging and meal',
-    url: null
+    url: 'https://github.com/IT22371836/Food-Delivery-Management-System'
   },
   {
     name: 'PixelVibe',
@@ -46,7 +46,7 @@ export const projects = [
     monogram: 'P',
     image: 'images/project-visuals/pixelvibe.jpg',
     imageAlt: 'Conceptual photography workspace with camera and prints',
-    url: null
+    url: 'https://github.com/IT22371836/Photography-Social-Media-Platform'
   },
   {
     name: 'Luxuriya',
@@ -58,7 +58,7 @@ export const projects = [
     monogram: 'L',
     image: 'images/project-visuals/luxuriya.jpg',
     imageAlt: 'Conceptual fashion shopping display',
-    url: null
+    url: 'https://github.com/IT22371836/Online-E-Shopping-Store'
   },
   {
     name: 'QuickDrive',
@@ -82,7 +82,7 @@ export const projects = [
     monogram: 'W',
     image: 'images/project-visuals/weather.jpg',
     imageAlt: 'Conceptual coastal weather scene with sun and rain clouds',
-    url: null
+    url: 'https://github.com/IT22371836/Weather-App'
   },
   {
     name: 'Quiz App',
