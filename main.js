@@ -46,7 +46,7 @@ projects.forEach(project => {
   preview.decoding = 'async';
   preview.width = 960;
   preview.height = 640;
-  art.append(preview, element('small', '', 'CONCEPTUAL VISUAL'));
+  art.append(preview);
   const content = element('div', 'project-content');
   content.append(element('span', 'project-category', project.category), element('h3', '', project.name + ' — ' + project.subtitle), element('p', '', project.summary));
   const tags = element('div', 'project-tags');
@@ -69,7 +69,9 @@ projects.forEach(project => {
 const skillGrid = document.getElementById('skills-grid');
 skills.forEach(group => {
   const block = element('article', 'skill-block reveal');
-  block.append(element('h3', '', group.category), element('p', '', group.items.join('  ·  ')));
+  const list = element('ul', 'skill-list');
+  group.items.forEach(item => list.append(element('li', '', item)));
+  block.append(element('h3', '', group.category), list);
   skillGrid.append(block);
 });
 
